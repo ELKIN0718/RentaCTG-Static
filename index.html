@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RENTACTG - Página principal</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap-5.3.8.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">RentaCTG</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Página principal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="autos.html">Autos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menuServicios" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Servicios
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="menuServicios">
+              <li><a class="dropdown-item" href="mantenimiento.html">Mantenimiento</a></li>
+              <li><a class="dropdown-item" href="montallantas.html">Montallantas</a></li>
+              <li><a class="dropdown-item" href="alineacion.html">Alineación</a></li>
+              <li><a class="dropdown-item" href="balanceo.html">Balanceo</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5 bg-primary text-white">
+    <div class="container text-center">
+      <h1 class="display-4">RENTACTG</h1>
+      <p class="lead">Vehículos cómodos, seguros y listos para cada viaje.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="py-5">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="images/auto1.jpg" class="card-img-top" alt="Sedán familiar">
+              <div class="card-body">
+                <h5 class="card-title">Sedán familiar</h5>
+                <p class="card-text">Ideal para recorridos urbanos y viajes cortos con comodidad.</p>
+                <a href="autos.html" class="btn btn-primary">Ver más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="images/auto2.jpg" class="card-img-top" alt="Camioneta SUV">
+              <div class="card-body">
+                <h5 class="card-title">Camioneta SUV</h5>
+                <p class="card-text">Más espacio, mayor estabilidad y excelente desempeño en carretera.</p>
+                <a href="autos.html" class="btn btn-primary">Ver más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="images/auto3.jpg" class="card-img-top" alt="Auto deportivo">
+              <div class="card-body">
+                <h5 class="card-title">Auto deportivo</h5>
+                <p class="card-text">Diseño moderno y estilo llamativo para ocasiones especiales.</p>
+                <a href="autos.html" class="btn btn-primary">Ver más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-md-3 mb-3">
+            <h4>Mantenimiento</h4>
+            <p>Revisión general para mantener el vehículo en buen estado.</p>
+
+          </div>
+          <div class="col-md-3 mb-3">
+            <h4>Montallantas</h4>
+            <p>Instalación y cambio de llantas con atención rápida.</p>
+          </div>
+          <div class="col-md-3 mb-3">
+            <h4>Alineación</h4>
+            <p>Mejora la estabilidad y corrige la dirección del vehículo.</p>
+          </div>
+          <div class="col-md-3 mb-3">
+            <h4>Balanceo</h4>
+            <p>Reduce vibraciones y mejora la conducción en carretera.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <div class="container">
+      <p class="mb-0">Actividad 3 - Renta Autos</p>
+    </div>
+  </footer>
+
+<script src="js/popper-2.11.8.min.js"></script>
+<script src="js/bootstrap-5.3.8.js"></script>
+</body>
+</html>
